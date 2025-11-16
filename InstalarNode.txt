@@ -1,0 +1,1 @@
+Instalamos node con express y jwt, también nodemon
