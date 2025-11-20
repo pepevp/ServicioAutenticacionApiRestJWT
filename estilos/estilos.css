@@ -1,0 +1,100 @@
+/* ---------- RESET ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* ---------- BODY GENERAL ---------- */
+body {
+    background: #f2f4f8;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 100vh;
+    padding: 40px 20px;
+    color: #333;
+}
+
+/* ---------- TITULOS ---------- */
+h1, h2 {
+    margin-bottom: 20px;
+    text-align: center;
+    color: #222;
+}
+
+/* ---------- FORMULARIO DE LOGIN ---------- */
+form {
+    background: #fff;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    width: 100%;
+    max-width: 350px;
+}
+
+label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+input:focus {
+    border-color: #0078ff;
+    outline: none;
+    box-shadow: 0 0 3px rgba(0,120,255,0.4);
+}
+
+/* ---------- BOTONES ---------- */
+button {
+    background: #0078ff;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.15s;
+}
+
+button:hover {
+    background: #005fcc;
+}
+
+/* ---------- MENSAJE DE ERROR ---------- */
+#error {
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #d30000;
+}
+
+/* ---------- PAGINA DE BIENVENIDA ---------- */
+#mensaje, #hora, #extra {
+    margin: 10px 0;
+    font-size: 17px;
+}
+
+/* ---------- PAGINA SIN PERMISOS ---------- */
+body.no-perm {
+    justify-content: center;
+}
+
+body.no-perm h1 {
+    font-size: 26px;
+    background: #fff;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
