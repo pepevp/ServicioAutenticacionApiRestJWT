@@ -2,7 +2,6 @@ async function cargarDatos() {
     const token = localStorage.getItem("token");
 
     if (!token) {
-        // No hay token → no tiene permisos
         window.location.href = "SinPermiso.html";
         return;
     }
@@ -15,7 +14,6 @@ async function cargarDatos() {
     });
 
     if (response.status === 403) {
-        // Token incorrecto o expirado → sin permisos
         window.location.href = "SinPermiso.html";
         return;
     }
@@ -35,7 +33,6 @@ async function cargarDatos() {
 // Cerrar sesión
 document.getElementById("logout").addEventListener("click", () => {
     localStorage.removeItem("token");
-    localStorage.removeItem("username");
     window.location.href = "index.html";
 });
 

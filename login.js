@@ -13,17 +13,14 @@ form.addEventListener("submit", async (e) => {
         body: JSON.stringify({ username, password })
     });
 
-    if (response.status === 401) {
+    if (!response.ok) {
         errorMsg.textContent = "Usuario o contraseña incorrectos";
         return;
     }
 
     const data = await response.json();
 
-    // Guardar el token en localStorage
     localStorage.setItem("token", data.token);
-    localStorage.setItem("username", data.username);
 
-    // Redirigir
     window.location.href = "bienvenida.html";
 });
